@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "imgs": [
     {
       "tag": "每日任务",
@@ -19,8 +19,8 @@
     },
     {
       "tag": "天气预报",
-      "src": "https://api.t1qq.com/api/sky/sc/gf/json/img/tq20261209.jpg"
+      "src": "https://api.t1qq.com/api/sky/sc/gf/json/img/tq20261210.jpg"
     }
   ],
-  "updated_at": "2026-12-09T01:50:09"
+  "updated_at": "2026-12-10T12:16:12+08:00"
 }
