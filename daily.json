@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "imgs": [
     {
       "tag": "每日任务",
@@ -19,22 +19,22 @@
     },
     {
       "tag": "天气预报",
-      "src": "https://api.t1qq.com/api/sky/sc/gf/json/img/tq20261212.jpg"
+      "src": "https://api.t1qq.com/api/sky/sc/gf/json/img/tq20261213.jpg"
     }
   ],
   "rw": [
     {
-      "text": "向一位朋友招手"
+      "text": "在水母上回复能量"
     },
     {
-      "text": "和陌生人一起坐在长凳上"
+      "text": "在荧光小菇旁回复能量"
     },
     {
-      "text": "收集30点烛火"
+      "text": "向一位玩家招手"
     },
     {
-      "text": "帮助老练音乐家"
+      "text": "帮助焦虑渔夫"
     }
   ],
-  "updated_at": "2026-12-12T16:11:42+08:00"
+  "updated_at": "2026-12-13T14:17:42+08:00"
 }
