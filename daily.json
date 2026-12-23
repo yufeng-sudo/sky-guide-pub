@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "imgs": [
     {
       "tag": "每日任务",
@@ -19,22 +19,22 @@
     },
     {
       "tag": "天气预报",
-      "src": "https://api.t1qq.com/api/sky/sc/gf/json/img/tq20261223.jpg"
+      "src": "https://api.t1qq.com/api/sky/sc/gf/json/img/tq20261224.jpg"
     }
   ],
   "rw": [
     {
-      "text": "拾起一只螃蟹"
+      "text": "向一位玩家鞠躬"
     },
     {
-      "text": "在荧光小菇旁回复能量"
+      "text": "点燃20根蜡烛"
     },
     {
-      "text": "向一位朋友做个动作"
+      "text": "净化10株黑暗植物"
     },
     {
-      "text": "找到一名位于暮土的先祖"
+      "text": "在水母上回复能量"
     }
   ],
-  "updated_at": "2026-12-23T05:25:54+08:00"
+  "updated_at": "2026-12-24T05:08:30+08:00"
 }
