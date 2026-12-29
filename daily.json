@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "imgs": [
     {
       "tag": "每日任务",
@@ -19,25 +19,9 @@
     },
     {
       "tag": "天气预报",
-      "src": "https://api.t1qq.com/api/sky/sc/gf/json/img/tq20261229.jpg"
+      "src": "https://api.t1qq.com/api/sky/sc/gf/json/img/tq20261230.jpg"
     }
   ],
-  "rw": [
-    {
-      "text": "在禁阁第二层冥想"
-    },
-    {
-      "text": "接受一位朋友的礼物"
-    },
-    {
-      "text": "收集30点烛火"
-    },
-    {
-      "text": "向一位朋友招手#r"
-    },
-    {
-      "text": "今日季节蜡烛所在地图：禁阁"
-    }
-  ],
-  "updated_at": "2026-12-29T08:36:53+08:00"
+  "rw": [],
+  "updated_at": "2026-12-30T06:03:45+08:00"
 }
