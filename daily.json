@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "imgs": [
     {
       "tag": "每日任务",
@@ -19,22 +19,9 @@
     },
     {
       "tag": "天气预报",
-      "src": "https://api.t1qq.com/api/sky/sc/gf/json/img/tq20270101.jpg"
+      "src": "https://api.t1qq.com/api/sky/sc/gf/json/img/tq20270102.jpg"
     }
   ],
-  "rw": [
-    {
-      "text": "向一位玩家鞠躬"
-    },
-    {
-      "text": "在水母上回复能量"
-    },
-    {
-      "text": "接受一位朋友的礼物"
-    },
-    {
-      "text": "帮助健忘说书人"
-    }
-  ],
-  "updated_at": "2027-01-01T05:51:04+08:00"
+  "rw": [],
+  "updated_at": "2027-01-02T06:00:34+08:00"
 }
